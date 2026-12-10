@@ -25,7 +25,7 @@
 <article class="sheet loupe" aria-labelledby="project-title">
 <header class="loupe-head">
 <h1 id="project-title">Finance</h1>
-<p class="edge-meta"><span class="code-wrap">05A · APP · OCT–NOV 2026</span></p>
+<p class="edge-meta"><span class="code-wrap">08A · APP · OCT–DEC 2026</span></p>
 <p class="one-liner">A private dashboard that turns ten years of budget spreadsheets into clear analysis</p>
 </header>
 <section class="shots" aria-labelledby="shots-title">
@@ -67,22 +67,31 @@
 <figcaption><span class="frame-code">4</span> Forecast: where the year will end and how accurate past forecasts were (sample data)</figcaption>
 </figure>
 </li>
-<li class="shot is-phone">
+<li class="shot is-screen">
 <span class="dx" aria-hidden="true">BK 400<svg class="dx-arrow" viewBox="0 0 6 8" aria-hidden="true" focusable="false"><path d="M0 0 6 4 0 8z"/></svg>5A</span><figure>
-<a class="shot-link" href="../img/finance-05-full.webp" data-full-width="780" data-full-height="1688" data-testid="loupe-shot-5">
-<span class="shot-img"><img src="../img/finance-05-240.webp" srcset="../img/finance-05-240.webp 240w, ../img/finance-05-400.webp 400w" sizes="(min-width: 860px) 170px, 46vw" width="240" height="519" alt="The Android app: same overview, phone layout (sample data)" loading="lazy" decoding="async"></span>
+<a class="shot-link" href="../img/finance-05-full.webp" data-full-width="1440" data-full-height="1250" data-testid="loupe-shot-5">
+<span class="shot-img"><img src="../img/finance-05-640.webp" srcset="../img/finance-05-640.webp 640w, ../img/finance-05-1120.webp 1120w" sizes="(min-width: 860px) 600px, calc(100vw - 92px)" width="640" height="556" alt="Crypto: money put in against what it is worth, and money put in each month (sample data)" loading="lazy" decoding="async"></span>
 <span class="visually-hidden">View larger</span>
 </a>
-<figcaption><span class="frame-code">5</span> The Android app: same overview, phone layout (sample data)</figcaption>
+<figcaption><span class="frame-code">5</span> Crypto: money put in against what it is worth, and money put in each month (sample data)</figcaption>
 </figure>
 </li>
 <li class="shot is-phone">
 <span class="dx" aria-hidden="true">BK 400<svg class="dx-arrow" viewBox="0 0 6 8" aria-hidden="true" focusable="false"><path d="M0 0 6 4 0 8z"/></svg>6A</span><figure>
 <a class="shot-link" href="../img/finance-06-full.webp" data-full-width="780" data-full-height="1688" data-testid="loupe-shot-6">
-<span class="shot-img"><img src="../img/finance-06-240.webp" srcset="../img/finance-06-240.webp 240w, ../img/finance-06-400.webp 400w" sizes="(min-width: 860px) 170px, 46vw" width="240" height="519" alt="Net worth on the phone (sample data)" loading="lazy" decoding="async"></span>
+<span class="shot-img"><img src="../img/finance-06-240.webp" srcset="../img/finance-06-240.webp 240w, ../img/finance-06-400.webp 400w" sizes="(min-width: 860px) 170px, 46vw" width="240" height="519" alt="The Android app: same overview, phone layout (sample data)" loading="lazy" decoding="async"></span>
 <span class="visually-hidden">View larger</span>
 </a>
-<figcaption><span class="frame-code">6</span> Net worth on the phone (sample data)</figcaption>
+<figcaption><span class="frame-code">6</span> The Android app: same overview, phone layout (sample data)</figcaption>
+</figure>
+</li>
+<li class="shot is-phone">
+<span class="dx" aria-hidden="true">BK 400<svg class="dx-arrow" viewBox="0 0 6 8" aria-hidden="true" focusable="false"><path d="M0 0 6 4 0 8z"/></svg>7A</span><figure>
+<a class="shot-link" href="../img/finance-07-full.webp" data-full-width="780" data-full-height="1688" data-testid="loupe-shot-7">
+<span class="shot-img"><img src="../img/finance-07-240.webp" srcset="../img/finance-07-240.webp 240w, ../img/finance-07-400.webp 400w" sizes="(min-width: 860px) 170px, 46vw" width="240" height="519" alt="Net worth on the phone (sample data)" loading="lazy" decoding="async"></span>
+<span class="visually-hidden">View larger</span>
+</a>
+<figcaption><span class="frame-code">7</span> Net worth on the phone (sample data)</figcaption>
 </figure>
 </li>
 </ol>
@@ -90,27 +99,29 @@
 </section>
 <div class="loupe-body">
 <div class="prose">
-<p>Finance reads yearly budget Google Sheets (read-only), keeps a synced copy in local SQLite and turns it into savings rate, category trends, outliers, net worth and a year-end forecast. Every number explains what it means and how it is calculated, and the app reconciles its totals against the sheets and shows where they differ. The same app ships as an Android app that runs its API and database entirely on the phone, with Google sign-in and a biometric app lock.</p>
+<p>Finance reads yearly budget Google Sheets (read-only), keeps a synced copy in local SQLite and turns it into savings rate, category trends, outliers, net worth and a year-end forecast. Every number explains what it means and how it is calculated, and the app reconciles its totals against the sheets and shows where they differ. A Crypto page reads a separate crypto sheet: money put in against what it is worth now, a chart of both over time, money put in each month, the fees and spread paid, and a prediction market account counted in net worth. The transactions list can filter by several categories at once. The same app ships as an Android app that runs its API and database entirely on the phone, with Google sign-in and a biometric app lock.</p>
 <h2>Highlights</h2>
 <ul class="highlights" role="list">
 <li>Incremental sync of a decade of yearly sheets, with reconciliation checks against the sheets' own totals</li>
 <li>Trends, lifestyle creep, outliers, net worth and a December forecast with its historical miss rate</li>
 <li>Inflation-adjusted view ('in today's prices') next to the amounts as recorded</li>
 <li>Ask page: plain-language questions answered by an LLM writing read-only SQL</li>
+<li>Crypto page: money in against worth, gain or loss, monthly bars, fees paid, and the prediction market account in net worth</li>
+<li>Transactions can be filtered by several categories at once</li>
 <li>One codebase runs on desktop (Node + SQLite) and fully offline on Android (sql.js in a WebView)</li>
 </ul>
 
 </div>
 <dl class="spec">
-<div><dt>Period</dt><dd>OCT–NOV 2026</dd></div>
+<div><dt>Period</dt><dd>OCT–DEC 2026</dd></div>
 <div><dt>Status</dt><dd>working</dd></div>
 <div><dt>Kind</dt><dd>app</dd></div>
 <div class="spec-stack"><dt>Stack</dt><dd><ul role="list"><li>Vue 3</li><li>TypeScript</li><li>Tailwind CSS v4</li><li>shadcn-vue</li><li>Unovis</li><li>Hono</li><li>SQLite (better-sqlite3 / sql.js)</li><li>Drizzle ORM</li><li>Google Sheets &amp; Drive API</li><li>Capacitor 8 (Android)</li><li>Kotlin</li><li>Vitest</li></ul></dd></div>
 </dl>
 </div>
 <nav class="roll-nav" aria-label="Other projects">
-<a href="../talas/" rel="prev" data-testid="loupe-prev"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6"/></svg><span><span class="frame-code">04A</span> Talas</span></a>
-<a href="../kp-oglas-extension/" rel="next" data-testid="loupe-next"><span><span class="frame-code">06A</span> KP Oglas pomoćnik</span><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+<a href="../eturista-helper/" rel="prev" data-testid="loupe-prev"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6"/></svg><span><span class="frame-code">07A</span> eTurista helper</span></a>
+<a href="../kp-oglas-extension/" rel="next" data-testid="loupe-next"><span><span class="frame-code">09A</span> KP Oglas pomoćnik</span><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
 </nav>
 </article>
 </main>
