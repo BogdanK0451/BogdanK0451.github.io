@@ -5,23 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Expense Voice | BogdanK0451</title>
 <meta name="description" content="Say an expense out loud and it lands as a row in your own Google Sheet">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#efeee9">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Expense Voice | BogdanK0451">
 <meta property="og:description" content="Say an expense out loud and it lands as a row in your own Google Sheet">
 <meta property="og:url" content="https://bogdank0451.github.io/expense-voice/">
 <link rel="canonical" href="https://bogdank0451.github.io/expense-voice/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%225%22%20fill%3D%22%231c1b1a%22%2F%3E%3Cpath%20d%3D%22M7%207h8v8H7zM17%207h8v8h-8zM7%2017h8v8H7zM17%2017h8v8h-8z%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E">
-<link rel="preload" href="../fonts/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../fonts/archivo-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%230b1020%22%2F%3E%3Cpath%20d%3D%22M7%207h8v8H7zM17%207h8v8h-8zM7%2017h8v8H7zM17%2017h8v8h-8z%22%20fill%3D%22%23efeee9%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preload" href="../fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
-<main>
-<nav class="back" aria-label="Back">
+<nav class="home-link" aria-label="Home">
 <a href="../" data-testid="project-back"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6"/></svg>All projects</a>
 </nav>
-<header class="page-head">
+<main>
+<header class="project-head">
 <h1>Expense Voice</h1>
 <p>Say an expense out loud and it lands as a row in your own Google Sheet</p>
 
@@ -78,11 +78,11 @@
 </section>
 <div class="details">
 <section aria-labelledby="about">
-<h2 id="about">About</h2>
+<h2 id="about">What it is</h2>
 <p>Expense Voice is a small Android app for logging spending by voice: tap the mic, say something like 'groceries 1500 dinars', check the preview and save. The recognised text goes to the owner's own Google Apps Script, which works out category, amount in the home currency and date; nothing is written until confirmed, and one tap undoes the last row. Version 4 is a from-scratch Kotlin rebuild of an older app whose source was lost, recovered from the decoded APK and redesigned.</p>
 </section>
 <section aria-labelledby="highlights">
-<h2 id="highlights">Highlights</h2>
+<h2 id="highlights">Good bits</h2>
 <ul class="highlights">
 <li>Rebuilt from a decoded APK after the original source was lost</li>
 <li>One explicit state machine for record, review, save and undo, fixing the old app's overlapping-action crashes</li>
@@ -103,10 +103,14 @@
 </section>
 </div>
 </main>
-<nav class="page-foot pager" aria-label="Other projects">
+<nav class="pager" aria-label="Other projects">
 <a href="../eturista-helper/" rel="prev" data-testid="project-prev"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6"/></svg>eTurista helper</a>
 <a href="../p2p-watch/" rel="next" data-testid="project-next">P2P Watch<svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
 </nav>
+<footer class="site-foot">
+<p>Screenshots use sample or public data.</p>
+<a class="text-link" href="https://github.com/BogdanK0451" data-testid="footer-github">GitHub</a>
+</footer>
 <dialog class="viewer" aria-label="Screenshot viewer" data-testid="viewer">
 <figure class="viewer-figure">
 <span class="viewer-zoom" aria-hidden="true" hidden></span>

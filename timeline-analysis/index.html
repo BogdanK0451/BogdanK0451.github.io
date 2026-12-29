@@ -5,23 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Timeline | BogdanK0451</title>
 <meta name="description" content="Hard numbers from a Google Timeline export: nights away, trips, flights and kilometres">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#efeee9">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Timeline | BogdanK0451">
 <meta property="og:description" content="Hard numbers from a Google Timeline export: nights away, trips, flights and kilometres">
 <meta property="og:url" content="https://bogdank0451.github.io/timeline-analysis/">
 <link rel="canonical" href="https://bogdank0451.github.io/timeline-analysis/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%225%22%20fill%3D%22%231c1b1a%22%2F%3E%3Cpath%20d%3D%22M7%207h8v8H7zM17%207h8v8h-8zM7%2017h8v8H7zM17%2017h8v8h-8z%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E">
-<link rel="preload" href="../fonts/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../fonts/archivo-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%230b1020%22%2F%3E%3Cpath%20d%3D%22M7%207h8v8H7zM17%207h8v8h-8zM7%2017h8v8H7zM17%2017h8v8h-8z%22%20fill%3D%22%23efeee9%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preload" href="../fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
-<main>
-<nav class="back" aria-label="Back">
+<nav class="home-link" aria-label="Home">
 <a href="../" data-testid="project-back"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6"/></svg>All projects</a>
 </nav>
-<header class="page-head">
+<main>
+<header class="project-head">
 <h1>Timeline</h1>
 <p>Hard numbers from a Google Timeline export: nights away, trips, flights and kilometres</p>
 
@@ -69,11 +69,11 @@
 </section>
 <div class="details">
 <section aria-labelledby="about">
-<h2 id="about">About</h2>
+<h2 id="about">What it is</h2>
 <p>Timeline reads the Google Maps Timeline export from an Android phone into a local SQLite database and turns it into statistics: nights away from home, distance by mode and year, recorded and estimated flights, trips, countries and personal records. Maps support the numbers instead of leading, with a 2D map for trips and a 3D globe for flights. Every figure says how it was counted, and gaps or estimates are shown as such rather than guessed. It runs only on localhost and re-imports by itself when a new export is saved.</p>
 </section>
 <section aria-labelledby="highlights">
-<h2 id="highlights">Highlights</h2>
+<h2 id="highlights">Good bits</h2>
 <ul class="highlights">
 <li>Nights counted by where you were at 3 a.m.; trips are runs of nights away from the home city</li>
 <li>Detects flights Google missed: 'teleports' of 700+ km or impossible ground speeds become estimated flights</li>
@@ -93,10 +93,14 @@
 </section>
 </div>
 </main>
-<nav class="page-foot pager" aria-label="Other projects">
-<a href="../poly-toolkit/" rel="prev" data-testid="project-prev"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6"/></svg>Poly Toolkit</a>
-<a href="../youtube-analysis/" rel="next" data-testid="project-next">Watched<svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+<nav class="pager" aria-label="Other projects">
+<a href="../jeftinije/" rel="prev" data-testid="project-prev"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6"/></svg>Jeftinije</a>
+<a href="../food-map/" rel="next" data-testid="project-next">Food Map<svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
 </nav>
+<footer class="site-foot">
+<p>Screenshots use sample or public data.</p>
+<a class="text-link" href="https://github.com/BogdanK0451" data-testid="footer-github">GitHub</a>
+</footer>
 <dialog class="viewer" aria-label="Screenshot viewer" data-testid="viewer">
 <figure class="viewer-figure">
 <span class="viewer-zoom" aria-hidden="true" hidden></span>

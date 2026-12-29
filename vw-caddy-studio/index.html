@@ -5,26 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VW Caddy Studio | BogdanK0451</title>
 <meta name="description" content="Interactive 3D studio to take a 2008 VW Caddy apart, part by part, in the browser">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#efeee9">
 <meta property="og:type" content="website">
 <meta property="og:title" content="VW Caddy Studio | BogdanK0451">
 <meta property="og:description" content="Interactive 3D studio to take a 2008 VW Caddy apart, part by part, in the browser">
 <meta property="og:url" content="https://bogdank0451.github.io/vw-caddy-studio/">
 <link rel="canonical" href="https://bogdank0451.github.io/vw-caddy-studio/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%225%22%20fill%3D%22%231c1b1a%22%2F%3E%3Cpath%20d%3D%22M7%207h8v8H7zM17%207h8v8h-8zM7%2017h8v8H7zM17%2017h8v8h-8z%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E">
-<link rel="preload" href="../fonts/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../fonts/archivo-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%230b1020%22%2F%3E%3Cpath%20d%3D%22M7%207h8v8H7zM17%207h8v8h-8zM7%2017h8v8H7zM17%2017h8v8h-8z%22%20fill%3D%22%23efeee9%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preload" href="../fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
-<main>
-<nav class="back" aria-label="Back">
+<nav class="home-link" aria-label="Home">
 <a href="../" data-testid="project-back"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6"/></svg>All projects</a>
 </nav>
-<header class="page-head">
+<main>
+<header class="project-head">
 <h1>VW Caddy Studio</h1>
 <p>Interactive 3D studio to take a 2008 VW Caddy apart, part by part, in the browser</p>
-<a class="open" href="https://vw-caddy-studio.vercel.app" data-testid="project-open">Open<svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M8 16 17 7M9.5 7H17v7.5"/></svg></a>
+<a class="btn" href="https://vw-caddy-studio.vercel.app" data-testid="project-open">Open it<svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M8 16 17 7M9.5 7H17v7.5"/></svg></a>
 </header>
 <section aria-labelledby="shots">
 <h2 id="shots" class="visually-hidden">Screenshots</h2>
@@ -83,15 +83,24 @@
 <figcaption>Phone layout: part details</figcaption>
 </figure>
 </li>
+<li class="shot" style="--ratio:1.4992">
+<figure>
+<a class="shot-link" href="../img/vw-caddy-studio-07-full.webp" data-full-width="994" data-full-height="663" data-testid="project-shot-7">
+<img src="../img/vw-caddy-studio-07-640.webp" srcset="../img/vw-caddy-studio-07-640.webp 640w" sizes="(min-width: 1200px) 40vw, (min-width: 601px) 60vw, 92vw" width="640" height="427" alt="A render of the whole model, taken apart" loading="lazy" decoding="async">
+<span class="visually-hidden">View larger</span>
+</a>
+<figcaption>A render of the whole model, taken apart</figcaption>
+</figure>
+</li>
 </ul>
 </section>
 <div class="details">
 <section aria-labelledby="about">
-<h2 id="about">About</h2>
+<h2 id="about">What it is</h2>
 <p>VW Caddy Studio is a browser-based 3D explorer of a 2008 Volkswagen Caddy Typ 2K Kombi with 2,847 separately named parts. You can explode the van with a slider, make areas see-through, open any assembly or part to read what it is and how it works, and view it in a studio, a car park, a garage or a city scene. The model is built by Blender Python scripts: every part follows the VW parts catalogue's drawings, and the geometry is cleaned and checked automatically. Photo mode path-traces the current view with WebGPU and a denoiser, and falls back to WebGL where WebGPU isn't available.</p>
 </section>
 <section aria-labelledby="highlights">
-<h2 id="highlights">Highlights</h2>
+<h2 id="highlights">Good bits</h2>
 <ul class="highlights">
 <li>2,847 individually named parts across 10 areas, every bolt and fastener included</li>
 <li>Explode slider plus per-area see-through and isolate controls</li>
@@ -111,10 +120,14 @@
 </section>
 </div>
 </main>
-<nav class="page-foot pager" aria-label="Other projects">
-<a href="../edge-lab/" rel="prev" data-testid="project-prev"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6"/></svg>Edge Lab</a>
-<a href="../jeftinije/" rel="next" data-testid="project-next">Jeftinije<svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+<nav class="pager" aria-label="Other projects">
+<a href="../parking-drone/" rel="prev" data-testid="project-prev"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6"/></svg>Parking Drone</a>
+<a href="../silverback/" rel="next" data-testid="project-next">SILVERBACK<svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
 </nav>
+<footer class="site-foot">
+<p>Screenshots use sample or public data.</p>
+<a class="text-link" href="https://github.com/BogdanK0451" data-testid="footer-github">GitHub</a>
+</footer>
 <dialog class="viewer" aria-label="Screenshot viewer" data-testid="viewer">
 <figure class="viewer-figure">
 <span class="viewer-zoom" aria-hidden="true" hidden></span>

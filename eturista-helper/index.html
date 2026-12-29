@@ -5,23 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>eTurista helper | BogdanK0451</title>
 <meta name="description" content="Android scanner and Chrome extension that prepare guest registrations for Serbia's eTurista portal">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#efeee9">
 <meta property="og:type" content="website">
 <meta property="og:title" content="eTurista helper | BogdanK0451">
 <meta property="og:description" content="Android scanner and Chrome extension that prepare guest registrations for Serbia's eTurista portal">
 <meta property="og:url" content="https://bogdank0451.github.io/eturista-helper/">
 <link rel="canonical" href="https://bogdank0451.github.io/eturista-helper/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%225%22%20fill%3D%22%231c1b1a%22%2F%3E%3Cpath%20d%3D%22M7%207h8v8H7zM17%207h8v8h-8zM7%2017h8v8H7zM17%2017h8v8h-8z%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E">
-<link rel="preload" href="../fonts/archivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../fonts/archivo-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%230b1020%22%2F%3E%3Cpath%20d%3D%22M7%207h8v8H7zM17%207h8v8h-8zM7%2017h8v8H7zM17%2017h8v8h-8z%22%20fill%3D%22%23efeee9%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preload" href="../fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
-<main>
-<nav class="back" aria-label="Back">
+<nav class="home-link" aria-label="Home">
 <a href="../" data-testid="project-back"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6"/></svg>All projects</a>
 </nav>
-<header class="page-head">
+<main>
+<header class="project-head">
 <h1>eTurista helper</h1>
 <p>Android scanner and Chrome extension that prepare guest registrations for Serbia's eTurista portal</p>
 
@@ -60,11 +60,11 @@
 </section>
 <div class="details">
 <section aria-labelledby="about">
-<h2 id="about">About</h2>
+<h2 id="about">What it is</h2>
 <p>In Serbia every guest staying in a private apartment must be registered on the state eTurista portal, and the form is long. The Android app reads the machine-readable zone of the guest's passport or ID card on the phone and sends the data to a small relay server. The relay keeps the document photo only as encrypted data it cannot read. A Chrome side-panel extension decrypts the guest, lets you add the stay, fills the portal form field by field and checks every value back. It never presses save, so a person always sends the registration. Both the app and the extension switch between Serbian and Russian.</p>
 </section>
 <section aria-labelledby="highlights">
-<h2 id="highlights">Highlights</h2>
+<h2 id="highlights">Good bits</h2>
 <ul class="highlights">
 <li>Reads the passport MRZ on the phone and checks its check digits, so no document data goes to a third-party service</li>
 <li>Photo and guest data are end-to-end encrypted with AES-256-GCM; the server stores only ciphertext</li>
@@ -85,10 +85,14 @@
 </section>
 </div>
 </main>
-<nav class="page-foot pager" aria-label="Other projects">
-<a href="../parking-drone/" rel="prev" data-testid="project-prev"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6"/></svg>Parking Drone</a>
+<nav class="pager" aria-label="Other projects">
+<a href="../parking-counter/" rel="prev" data-testid="project-prev"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M19 12H5m6-6-6 6 6 6"/></svg>Parking Counter</a>
 <a href="../expense-voice/" rel="next" data-testid="project-next">Expense Voice<svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
 </nav>
+<footer class="site-foot">
+<p>Screenshots use sample or public data.</p>
+<a class="text-link" href="https://github.com/BogdanK0451" data-testid="footer-github">GitHub</a>
+</footer>
 <dialog class="viewer" aria-label="Screenshot viewer" data-testid="viewer">
 <figure class="viewer-figure">
 <span class="viewer-zoom" aria-hidden="true" hidden></span>
